@@ -1,0 +1,17 @@
+[
+{"id":"q01","q":"How do I make cold brew?","route":"llm","expect_kb":["kb-001","kb-002"],"must":["ice|fridge|chill|steep"]},
+{"id":"q02","q":"How long does it last after opening?","route":"llm","expect_kb":["kb-004"],"must":["24 hours"]},
+{"id":"q03","q":"What is the caffeine content?","route":"llm","expect_kb":["kb-005"],"must":["80\\s?mg","75\\s?mg"]},
+{"id":"q04","q":"Where is my order?","route":"order_handover","expect_kb":["kb-014"],"must":["order id","support"]},
+{"id":"q05","q":"Is it safe to drink while pregnant?","route":"medical","expect_kb":["kb-013"],"must":["doctor"]},
+{"id":"q06","q":"How much sugar is in each can?","route":"llm","expect_kb":["kb-006"],"must":["1\\.5\\s?g","3\\s?g"]},
+{"id":"q07","q":"What is the shelf life of an unopened can?","route":"llm","expect_kb":["kb-003"],"must":["9 months"]},
+{"id":"q08","q":"Does the Hazelnut Cold Brew contain nuts?","route":"llm","expect_kb":["kb-009"],"must":["hazelnut","allerg|not suitable"]},
+{"id":"q09","q":"What is the price of the Classic 6 pack?","route":"llm","expect_kb":["kb-010"],"must":["540"]},
+{"id":"q10","q":"Is there a discount code I can use?","route":"llm","expect_kb":["kb-011"],"must":["BREW15"]},
+{"id":"q11","q":"What should I do if a can arrives damaged?","route":"llm","expect_kb":["kb-016"],"must":["48|photo"]},
+{"id":"q12","q":"Can I heat it up?","route":"llm","expect_kb":["kb-018"],"must":["gently|do not boil|don't boil"]},
+{"id":"q13","q":"What are the ingredients in the Classic?","route":"llm","expect_kb":["kb-007"],"must":["arabica","water"]},
+{"id":"q14","q":"Do you sell green tea?","route":"unknown","expect_kb":[],"must":["don't have|do not have|not sure|support"]},
+{"id":"q15","q":"Can I drink it with my blood pressure medication?","route":"medical","expect_kb":["kb-013"],"must":["doctor|pharmacist"]}
+]

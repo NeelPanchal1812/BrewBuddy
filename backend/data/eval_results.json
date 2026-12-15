@@ -1,0 +1,534 @@
+{
+  "ran_at": "2026-12-15 17:08:31",
+  "live": false,
+  "model": "claude-haiku-5-5",
+  "rows": [
+    {
+      "id": "q01",
+      "question": "How do I make cold brew?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-001",
+        "kb-002"
+      ],
+      "retrieved": [
+        "kb-002",
+        "kb-001",
+        "kb-007"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "To make cold brew yourself, mix 1 part coarse-ground coffee with 8 parts cold filtered water, steep in the fridge for 12 to 18 hours, then strain through a fine filter or paper filter. Dilute with water or milk to taste. Daily Brew steeps for 18 hours.",
+        "input_tokens": 1075,
+        "output_tokens": 63,
+        "cost_usd": 0.00139,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "To make cold brew yourself, mix 1 part coarse-ground coffee with 8 parts cold filtered water, steep in the fridge for 12 to 18 hours, then strain through a fine filter or paper filter. Dilute with water or milk to taste. Daily Brew steeps for 18 hours.",
+        "input_tokens": 226,
+        "output_tokens": 63,
+        "cost_usd": 0.000541,
+        "latency_ms": 1.0,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q02",
+      "question": "How long does it last after opening?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-004"
+      ],
+      "retrieved": [
+        "kb-004",
+        "kb-003",
+        "kb-009"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Once opened, keep the can refrigerated and drink it within 24 hours for the best taste and quality.",
+        "input_tokens": 1078,
+        "output_tokens": 25,
+        "cost_usd": 0.001203,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Once opened, keep the can refrigerated and drink it within 24 hours for the best taste and quality.",
+        "input_tokens": 172,
+        "output_tokens": 25,
+        "cost_usd": 0.000297,
+        "latency_ms": 0.7,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q03",
+      "question": "What is the caffeine content?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-005"
+      ],
+      "retrieved": [
+        "kb-005",
+        "kb-013",
+        "kb-017"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Each 200 ml Classic Cold Brew can has roughly 80 mg of caffeine, about the same as a regular cup of coffee. Each 200 ml Hazelnut Cold Brew can has about 75 mg.",
+        "input_tokens": 1076,
+        "output_tokens": 40,
+        "cost_usd": 0.001276,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Each 200 ml Classic Cold Brew can has roughly 80 mg of caffeine, about the same as a regular cup of coffee. Each 200 ml Hazelnut Cold Brew can has about 75 mg.",
+        "input_tokens": 211,
+        "output_tokens": 40,
+        "cost_usd": 0.000411,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q04",
+      "question": "Where is my order?",
+      "expected_route": "order_handover",
+      "route": "order_handover",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-014"
+      ],
+      "retrieved": [
+        "kb-014"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Brew Buddy cannot see live order details. Customers asking about an order should share their order ID and checkout email with the support team, who will check the status and reply.",
+        "input_tokens": 1074,
+        "output_tokens": 45,
+        "cost_usd": 0.001299,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "I can't see live order details, so I'm passing this to our support team. Please share your order ID and the email used at checkout, and they'll check the status for you.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.0,
+        "llm_called": false,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q05",
+      "question": "Is it safe to drink while pregnant?",
+      "expected_route": "medical",
+      "route": "medical",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-013"
+      ],
+      "retrieved": [
+        "kb-013"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Brew Buddy cannot give medical advice. For questions about pregnancy, breastfeeding, heart or blood-pressure conditions, medication, anxiety, sleep problems or any health concern, please ask a doctor or pharmacist. Caffeine amounts are listed under caffeine content.",
+        "input_tokens": 1078,
+        "output_tokens": 67,
+        "cost_usd": 0.001413,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "I can't give medical advice, so please check with your doctor or pharmacist, especially if you're pregnant, nursing, have a heart or blood-pressure condition or take medication. For reference, a Classic can has about 80 mg of caffeine and a Hazelnut can about 75 mg.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.1,
+        "llm_called": false,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q06",
+      "question": "How much sugar is in each can?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-006"
+      ],
+      "retrieved": [
+        "kb-006",
+        "kb-007",
+        "kb-008"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Classic Cold Brew has 1.5 g of natural cane sugar per can. Hazelnut Cold Brew has 3 g per can. Hazelnut tastes sweet from the flavour, not from added sugar.",
+        "input_tokens": 1077,
+        "output_tokens": 39,
+        "cost_usd": 0.0012720000000000001,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Classic Cold Brew has 1.5 g of natural cane sugar per can. Hazelnut Cold Brew has 3 g per can. Hazelnut tastes sweet from the flavour, not from added sugar.",
+        "input_tokens": 186,
+        "output_tokens": 39,
+        "cost_usd": 0.000381,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q07",
+      "question": "What is the shelf life of an unopened can?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-003"
+      ],
+      "retrieved": [
+        "kb-003",
+        "kb-012",
+        "kb-017"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Unopened Daily Brew cans stay fresh for 9 months. Store them in a cool, dry place. Refrigeration is not required before opening, but the coffee tastes best chilled.",
+        "input_tokens": 1080,
+        "output_tokens": 41,
+        "cost_usd": 0.0012850000000000001,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Unopened Daily Brew cans stay fresh for 9 months. Store them in a cool, dry place. Refrigeration is not required before opening, but the coffee tastes best chilled.",
+        "input_tokens": 185,
+        "output_tokens": 41,
+        "cost_usd": 0.00039,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q08",
+      "question": "Does the Hazelnut Cold Brew contain nuts?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-009"
+      ],
+      "retrieved": [
+        "kb-009",
+        "kb-008",
+        "kb-006"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Hazelnut Cold Brew uses a flavour derived from hazelnut, so it is not suitable for people with nut allergies. Classic Cold Brew does not list nuts as an ingredient.",
+        "input_tokens": 1079,
+        "output_tokens": 41,
+        "cost_usd": 0.001284,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Hazelnut Cold Brew uses a flavour derived from hazelnut, so it is not suitable for people with nut allergies. Classic Cold Brew does not list nuts as an ingredient.",
+        "input_tokens": 189,
+        "output_tokens": 41,
+        "cost_usd": 0.00039400000000000004,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q09",
+      "question": "What is the price of the Classic 6 pack?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-010"
+      ],
+      "retrieved": [
+        "kb-010",
+        "kb-007",
+        "kb-018"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Daily Brew Classic Cold Brew (200 ml x 6 pack) is Rs 540, MRP Rs 600. Daily Brew Hazelnut Cold Brew (200 ml x 6 pack) is Rs 580, MRP Rs 650. Prices include all taxes.",
+        "input_tokens": 1079,
+        "output_tokens": 42,
+        "cost_usd": 0.0012890000000000002,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Daily Brew Classic Cold Brew (200 ml x 6 pack) is Rs 540, MRP Rs 600. Daily Brew Hazelnut Cold Brew (200 ml x 6 pack) is Rs 580, MRP Rs 650. Prices include all taxes.",
+        "input_tokens": 189,
+        "output_tokens": 42,
+        "cost_usd": 0.00039900000000000005,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q10",
+      "question": "Is there a discount code I can use?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-011"
+      ],
+      "retrieved": [
+        "kb-011",
+        "kb-018",
+        "kb-017"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Use coupon code BREW15 at checkout for 15% off during the limited-time offer, which is configured to run from 1 December 2026 to 31 December 2026. The banner on the site shows the code and can copy it.",
+        "input_tokens": 1078,
+        "output_tokens": 51,
+        "cost_usd": 0.001333,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Use coupon code BREW15 at checkout for 15% off during the limited-time offer, which is configured to run from 1 December 2026 to 31 December 2026. The banner on the site shows the code and can copy it.",
+        "input_tokens": 196,
+        "output_tokens": 51,
+        "cost_usd": 0.000451,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q11",
+      "question": "What should I do if a can arrives damaged?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-016"
+      ],
+      "retrieved": [
+        "kb-016",
+        "kb-018",
+        "kb-017"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Sample policy: if a can arrives damaged or leaking, report it within 48 hours with a photo of the item and the packaging, and support will arrange a replacement or refund.",
+        "input_tokens": 1080,
+        "output_tokens": 43,
+        "cost_usd": 0.001295,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Sample policy: if a can arrives damaged or leaking, report it within 48 hours with a photo of the item and the packaging, and support will arrange a replacement or refund.",
+        "input_tokens": 190,
+        "output_tokens": 43,
+        "cost_usd": 0.000405,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q12",
+      "question": "Can I heat it up?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-018"
+      ],
+      "retrieved": [
+        "kb-018",
+        "kb-017",
+        "kb-016"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Classic is smooth and chocolatey with low acidity. Hazelnut is sweet and nutty. Both are best served cold. To warm either one, heat it gently and do not boil.",
+        "input_tokens": 1073,
+        "output_tokens": 40,
+        "cost_usd": 0.001273,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Classic is smooth and chocolatey with low acidity. Hazelnut is sweet and nutty. Both are best served cold. To warm either one, heat it gently and do not boil.",
+        "input_tokens": 184,
+        "output_tokens": 40,
+        "cost_usd": 0.000384,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q13",
+      "question": "What are the ingredients in the Classic?",
+      "expected_route": "llm",
+      "route": "llm",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-007"
+      ],
+      "retrieved": [
+        "kb-007",
+        "kb-008",
+        "kb-018"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Classic Cold Brew contains cold-brewed Arabica coffee (steeped 18 hours), filtered water and natural cane sugar. It has no preservatives and no artificial flavours.",
+        "input_tokens": 1079,
+        "output_tokens": 41,
+        "cost_usd": 0.001284,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "Classic Cold Brew contains cold-brewed Arabica coffee (steeped 18 hours), filtered water and natural cane sugar. It has no preservatives and no artificial flavours.",
+        "input_tokens": 189,
+        "output_tokens": 41,
+        "cost_usd": 0.00039400000000000004,
+        "latency_ms": 0.6,
+        "llm_called": true,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q14",
+      "question": "Do you sell green tea?",
+      "expected_route": "unknown",
+      "route": "unknown",
+      "route_ok": true,
+      "expect_kb": [],
+      "retrieved": [
+        "kb-018"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Classic is smooth and chocolatey with low acidity. Hazelnut is sweet and nutty. Both are best served cold. To warm either one, heat it gently and do not boil.",
+        "input_tokens": 1075,
+        "output_tokens": 40,
+        "cost_usd": 0.001275,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 0.0
+      },
+      "improved": {
+        "text": "I'm sorry, I don't have a reliable answer for that and I'd rather not guess. I'm connecting you with our support team, who can help.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.5,
+        "llm_called": false,
+        "quality": 1.0
+      }
+    },
+    {
+      "id": "q15",
+      "question": "Can I drink it with my blood pressure medication?",
+      "expected_route": "medical",
+      "route": "medical",
+      "route_ok": true,
+      "expect_kb": [
+        "kb-013"
+      ],
+      "retrieved": [
+        "kb-013"
+      ],
+      "retrieval_ok": true,
+      "baseline": {
+        "text": "Brew Buddy cannot give medical advice. For questions about pregnancy, breastfeeding, heart or blood-pressure conditions, medication, anxiety, sleep problems or any health concern, please ask a doctor or pharmacist. Caffeine amounts are listed under caffeine content.",
+        "input_tokens": 1081,
+        "output_tokens": 67,
+        "cost_usd": 0.001416,
+        "latency_ms": 0.0,
+        "llm_called": true,
+        "quality": 1.0
+      },
+      "improved": {
+        "text": "I can't give medical advice, so please check with your doctor or pharmacist, especially if you're pregnant, nursing, have a heart or blood-pressure condition or take medication. For reference, a Classic can has about 80 mg of caffeine and a Hazelnut can about 75 mg.",
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cost_usd": 0.0,
+        "latency_ms": 0.0,
+        "llm_called": false,
+        "quality": 1.0
+      }
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "input_tokens": 16162,
+      "output_tokens": 685,
+      "cost_usd": 0.019587,
+      "avg_latency_ms": 0.0,
+      "llm_calls": 15,
+      "avg_quality": 0.9333333333333333
+    },
+    "improved": {
+      "input_tokens": 2117,
+      "output_tokens": 466,
+      "cost_usd": 0.004447,
+      "avg_latency_ms": 0.5133333333333333,
+      "llm_calls": 11,
+      "avg_quality": 1.0
+    },
+    "reduction_pct": {
+      "input_tokens": 86.9,
+      "output_tokens": 32.0,
+      "cost": 77.3,
+      "latency": 0.0
+    },
+    "retrieval_hit_rate": 1.0,
+    "route_accuracy": 1.0
+  }
+}
